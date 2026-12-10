@@ -4,7 +4,7 @@
 
 The official Windows launcher and download channel for Raijin Client on Minecraft: Java Edition 1.8.9.
 
-**[GitHub Releases](https://github.com/RaijinClient/Raijin-Launcher/releases)** · [Report a launcher issue](https://github.com/RaijinClient/Raijin-Launcher/issues/new)
+**[GitHub Releases](https://github.com/RaijinClient/releases/releases)** · [Report a launcher issue](https://github.com/RaijinClient/releases/issues/new)
 
 ## Download
 
